@@ -1,0 +1,102 @@
+--- INIZIO SIMULAZIONE DEMO ---
+Aggiunta persona: Mario Rossi (admin@club.it)
+Aggiunta persona: Luca Bianchi (luca@mail.it)
+Aggiunta persona: Anna Verdi (anna@mail.it)
+Aggiunta attività: GARA: Maratona 2026
+Aggiunta attività: CORSO: Tennis Base
+
+-- Passo 2: Operazioni Admin --
+Admin aggiunge nuovo socio...
+Aggiunta persona: Giulia Neri (giulia@mail.it)
+Admin rimuove socio Luca...
+Rimossa persona: luca@mail.it
+
+-- Passo 3 & 4: Azioni Socio --
+Socio selezionato: anna@mail.it
+Il socio si iscrive a Gara e Corso...
+Il socio cancella l'iscrizione alla Gara...
+
+-- Passo 5: Report Finale --
+UTENTI NEL SISTEMA:
+ - Mario Rossi (admin@club.it)
+ - Anna Verdi (anna@mail.it)
+ - Giulia Neri (giulia@mail.it)
+STATO ATTIVITÀ:
+ - GARA: Maratona 2026 | Iscritti: Nessuno
+ - CORSO: Tennis Base | Iscritti: anna@mail.it, 
+REGISTRAZIONE: Nuova persona aggiunta -> Demo User (demo@test.it)
+ISCRIZIONE: Demo si è iscritto a Maratona Invernale
+DISISCRIZIONE: Demo ha lasciato Maratona Invernale
+ADMIN: Aggiunta nuova attività -> GARA: Prova
+REGISTRAZIONE: Nuova persona aggiunta -> Alessio Gogo (alessiogogo@gmail.com)
+ISCRIZIONE: Alessio si è iscritto a Prova
+REGISTRAZIONE: Nuova persona aggiunta -> prova prova (ae@prova.it)
+REGISTRAZIONE: Nuova persona aggiunta -> prova prova (alessio@prova.it)
+ISCRIZIONE: prova si è iscritto a Maratona Invernale
+DISISCRIZIONE: prova ha lasciato Corso Nuoto
+ISCRIZIONE: prova si è iscritto a Corso Nuoto
+DISISCRIZIONE: prova ha lasciato Maratona Invernale
+ISCRIZIONE: prova si è iscritto a Maratona Invernale
+DISISCRIZIONE: prova ha lasciato Corso Nuoto
+ADMIN: Aggiunta nuova attività -> CORSO: corso di sesso
+ISCRIZIONE: prova si è iscritto a corso di sesso
+REGISTRAZIONE: Nuova persona aggiunta -> Arashpreet Singh (arashpreet@gmail.com)
+ISCRIZIONE: Arashpreet si è iscritto a Maratona Invernale
+ISCRIZIONE: Arashpreet si è iscritto a Corso Nuoto
+DISISCRIZIONE: Arashpreet ha lasciato Corso Nuoto
+DISISCRIZIONE: Arashpreet ha lasciato Maratona Invernale
+REGISTRAZIONE: Nuova persona aggiunta -> Demo User (demo@test.it)
+ISCRIZIONE: Demo si è iscritto a Maratona Invernale
+DISISCRIZIONE: Demo ha lasciato Maratona Invernale
+REGISTRAZIONE: Nuova persona aggiunta -> Demo User (demo@test.it)
+ISCRIZIONE: Demo si è iscritto a Maratona Invernale
+DISISCRIZIONE: Demo ha lasciato Maratona Invernale
+REGISTRAZIONE: Nuova persona aggiunta -> Arashpreet Singh (arashpreet@gmail.com)
+ISCRIZIONE: Arashpreet si è iscritto a Maratona Invernale
+ISCRIZIONE: Arashpreet si è iscritto a Corso Nuoto
+DISISCRIZIONE: Arashpreet ha lasciato Corso Nuoto
+DISISCRIZIONE: Arashpreet ha lasciato Maratona Invernale
+ISCRIZIONE: Mario si è iscritto a Corso Nuoto
+DISISCRIZIONE: Mario ha lasciato Corso Nuoto
+ADMIN: Aggiunta nuova attività -> CORSO: asdasd
+ADMIN: Rimossa attività asdasd
+REGISTRAZIONE: Nuova persona aggiunta -> arashpreet singh (arashpreet@gmail.com)
+ISCRIZIONE: arashpreet si è iscritto a Corso Nuoto
+DISISCRIZIONE: arashpreet ha lasciato Corso Nuoto
+ISCRIZIONE: arashpreet si è iscritto a Maratona Invernale
+ISCRIZIONE: Mario si è iscritto a Maratona Invernale
+REGISTRAZIONE: Nuova persona aggiunta -> arashpreet dingh (a@a.a)
+ISCRIZIONE: arashpreet si è iscritto a Maratona Invernale
+DISISCRIZIONE: arashpreet ha lasciato Maratona Invernale
+ISCRIZIONE: arashpreet si è iscritto a Maratona Invernale
+REGISTRAZIONE: Nuova persona aggiunta -> arashpreet singh (arashpreet@gmail.com)
+ISCRIZIONE: arashpreet si è iscritto a Maratona Invernale
+DISISCRIZIONE: arashpreet ha lasciato Maratona Invernale
+ISCRIZIONE: arashpreet si è iscritto a Maratona Invernale
+DISISCRIZIONE: arashpreet ha lasciato Maratona Invernale
+REGISTRAZIONE: Nuova persona aggiunta -> Demo User (demo@test.it)
+ISCRIZIONE: Demo si è iscritto a Maratona Invernale
+DISISCRIZIONE: Demo ha lasciato Maratona Invernale
+ISCRIZIONE: Demo si è iscritto a Corso Nuoto
+ISCRIZIONE: Demo si è iscritto a Maratona Invernale
+DISISCRIZIONE: Demo ha lasciato Maratona Invernale
+REGISTRAZIONE: Nuova persona aggiunta -> arashpreet singh (arashpreet@gmail.com)
+ISCRIZIONE: arashpreet si è iscritto a Maratona Invernale
+DISISCRIZIONE: arashpreet ha lasciato Maratona Invernale
+ISCRIZIONE: Mario si è iscritto a Maratona Invernale
+REGISTRAZIONE: Nuova persona aggiunta -> Arashpreet Singh (arashpreet@gmail.com)
+ISCRIZIONE: Arashpreet si è iscritto a Maratona Invernale
+DISISCRIZIONE: Arashpreet ha lasciato Maratona Invernale
+ISCRIZIONE: Arashpreet si è iscritto a Corso Nuoto
+DISISCRIZIONE: Arashpreet ha lasciato Corso Nuoto
+ADMIN: Aggiunta nuova attività -> CORSO: Calcio
+ISCRIZIONE: Arashpreet si è iscritto a Calcio
+DISISCRIZIONE: Arashpreet ha lasciato Calcio
+ISCRIZIONE: Arashpreet si è iscritto a Corso Nuoto
+ISCRIZIONE: Arashpreet si è iscritto a Maratona Invernale
+ISCRIZIONE: Arashpreet si è iscritto a Calcio
+DISISCRIZIONE: Arashpreet ha lasciato Calcio
+ADMIN: Rimossa attività Calcio
+REGISTRAZIONE: Nuova persona aggiunta -> Demo User (demo@test.it)
+ISCRIZIONE: Demo si è iscritto a Maratona Invernale
+DISISCRIZIONE: Demo ha lasciato Maratona Invernale
